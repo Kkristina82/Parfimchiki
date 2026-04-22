@@ -3,9 +3,9 @@ main = "src/index.ts"
 compatibility_date = "2026-04-22"
 
 [vars]
-ADMIN_USER_IDS = ""
+ADMIN_USER_IDS = "7443699603"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "dyhi-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "f1a33366-c4e0-4420-b781-eee2dd3d6e78"
